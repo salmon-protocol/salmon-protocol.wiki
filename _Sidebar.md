@@ -1,1 +1,1 @@
-* [Old WIKI entries](https://github.com/salmon-protocol/salmon-protocol/tree/wiki)
+[Old WIKI entries](https://github.com/salmon-protocol/salmon-protocol/tree/wiki)
