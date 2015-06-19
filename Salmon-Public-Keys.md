@@ -21,9 +21,9 @@ Just publish public keys from any XRD, which lets us map any URI (including Webf
 ```
 
 where salmon-pkey is a URL-parameter-encoded string, with parameters
-s=Earliest timestamp that key is valid for (required)
-e=Oldtest timestamp that key is valid for (optional)
-k=bytes of public key, in base64 encoded form.
+* s=Earliest timestamp that key is valid for (required)
+* e=Oldtest timestamp that key is valid for (optional)
+* k=bytes of public key, in base64 encoded form.
 
 
 Then there's the question of how to deal with key rotation and key revocation.  I propose that these be handled with the same format, different rel value:
