@@ -10,7 +10,7 @@ PROPOSAL:  For full generality, Salmon needs a Public Key Infrastructure, so thi
 
 Just publish public keys from any XRD, which lets us map any URI (including Webfinger acct:joe@example.org URIs) to a public key for that user:
 
-```
+```XML
 <XRD>
 ...
 <Link>
@@ -18,16 +18,17 @@ Just publish public keys from any XRD, which lets us map any URI (including Webf
   <URI>data:application/salmon-publickey,s=blah,e=bleh,k=AHEIJ3334...</URI>
 </Link>
 </XRD>
+```
 
 where salmon-pkey is a URL-parameter-encoded string, with parameters
 s=Earliest timestamp that key is valid for (required)
 e=Oldtest timestamp that key is valid for (optional)
 k=bytes of public key, in base64 encoded form.
-```
+
 
 Then there's the question of how to deal with key rotation and key revocation.  I propose that these be handled with the same format, different rel value:
 
-```
+```XML
 <Link>
   <Rel>http://salmon-protocol.org/historical-publickey</Rel>
   <URI>data:application/salmon-publickey,s=0,e=5,k=AHEIJ3334...</URI>
